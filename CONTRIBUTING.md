@@ -9,7 +9,7 @@ The following is a set of guidelines for contributing to any of our [Verbb plugi
 - [Pull Requests](#pull-requests)
 
 ## Security Disclosures
-If you discover a security vulnerability, please review our [Security Policy](https://github.com/verbb/.github/blob/master/SECURITY.md), then report the issue directly to us from [verbb.io/contact](https://verbb.io/contact). We will review and respond privately via email.
+If you discover a security vulnerability, please don't open a public issue. Report it privately by following our [Security Policy](https://github.com/verbb/.github/blob/main/SECURITY.md).
 
 ## Bug Reports & Feature Requests
 Before submitting bug reports and feature requests, please search through open issues to see if yours has already been filed.
